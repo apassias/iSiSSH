@@ -1,3 +1,7 @@
+## 3.0.0-beta.3
+
+Nom court iSiSSH dans le menu de gauche. Depuis Info, active « Afficher dans la barre latérale » avec ton compte administrateur.
+
 ## 3.0.0-beta.2
 
 Démarrage avec une seule instance de Tini pour gérer les processus enfants. Aucun changement de droits ou de configuration utilisateur.
