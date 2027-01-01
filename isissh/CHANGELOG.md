@@ -1,3 +1,7 @@
+## 3.0.0-beta.5
+
+Vérification du compte après la connexion et au retour dans l’application. Accès direct à Codex A ou B et reprise du terminal. Une demande de connexion en attente reste active en arrière-plan jusqu’à sa fin ou son expiration.
+
 ## 3.0.0-beta.4
 
 Codex CLI 0.180.0. Bouton Copier dans chaque terminal avec sélection tactile du texte disponible. Bouton Copier le code dans la fenêtre de connexion.
