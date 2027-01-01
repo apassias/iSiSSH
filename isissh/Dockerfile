@@ -1,5 +1,5 @@
 FROM node:22-bookworm-slim AS cli
-RUN npm install -g @openai/codex@0.125.0 && codex --version
+RUN npm install -g @openai/codex@0.180.0 && codex --version
 
 FROM python:3.12-slim-bookworm
 RUN apt-get update && apt-get install -y --no-install-recommends tmux openssh-client git ca-certificates curl tini ripgrep && rm -rf /var/lib/apt/lists/* \

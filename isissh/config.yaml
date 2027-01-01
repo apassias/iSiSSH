@@ -1,5 +1,5 @@
 name: iSiSSH Studio (bêta)
-version: "3.0.0-beta.3"
+version: "3.0.0-beta.4"
 slug: isissh
 description: Terminal SSH et atelier Codex pour Home Assistant
 arch: [amd64, aarch64]
