@@ -1,9 +1,11 @@
 name: iSiSSH Studio (bêta)
-version: "3.0.0-beta.1"
+version: "3.0.0-beta.2"
 slug: isissh
 description: Terminal SSH et atelier Codex pour Home Assistant
 arch: [amd64, aarch64]
 startup: application
+# Tini is already the image entrypoint and must run as PID 1.
+init: false
 boot: manual
 ingress: true
 ingress_port: 8099
