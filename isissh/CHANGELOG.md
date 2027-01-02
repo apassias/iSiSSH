@@ -1,3 +1,7 @@
+## 3.0.0-beta.8
+
+Onglets persistants, brouillons texte et chronomètres indépendants. Volets scindés, plein écran et connexions repliées. Gestion des discussions et des archives. Attendre la fin des tâches avant la mise à jour.
+
 ## 3.0.0-beta.7
 
 Reprise des discussions des terminaux depuis Chats ou /resume, recherche et onglets ouverts. Dictée en français avec relance après un silence et bouton Stop sur navigateur compatible. Attendre la fin des tâches avant la mise à jour.

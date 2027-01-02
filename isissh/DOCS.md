@@ -5,7 +5,7 @@ Essayer sur une VM de test, après sauvegarde complète. Ne pas utiliser sur une
 1. Active le mode avancé dans ton profil. Va dans Paramètres → Personnes → Utilisateurs. Ouvre ton utilisateur administrateur et copie son identifiant de 32 caractères.
 2. Dans la configuration de l’application, renseigne cet identifiant dans `owner_id`. Ne fournis ni mot de passe ni jeton. Laisse `autonomous` désactivé. Enregistre, démarre et ouvre l’interface via Home Assistant. Aucun port à publier.
 3. Vérifie que le terminal fonctionne. Pour utiliser Codex, lis les risques ci-dessous. Si tu acceptes ces droits, active `autonomous`, enregistre et redémarre l’application. Choisis Connexion à Codex et termine l’authentification sur ton propre appareil.
-4. Ouvre Codex A. Pour un premier essai, demande « Lance ha-dev check sans rien modifier ». Codex B ouvre une deuxième session. Évite les modifications simultanées du même fichier. Fermer un onglet détache la session Codex. Arrêter l’application coupe ses processus.
+4. Ouvre Discussions Codex puis Nouvelle discussion. Pour un premier essai, demande « Lance ha-dev check sans rien modifier ». Le bouton + des onglets ouvre une deuxième discussion. Évite les modifications simultanées du même fichier. Fermer un onglet détache la session Codex. Arrêter l’application coupe ses processus.
 
 ## Droits et précautions
 
@@ -17,7 +17,7 @@ En cas d’accès refusé, vérifie le compte connecté, son ID et la présence 
 
 ## Discussions Codex
 
-Une fois connecté, ouvre Discussions Codex ou Chats. Choisis une discussion récente de /homeassistant ou touche Nouvelle discussion. Les discussions ouvertes ont chacune un onglet. Le brouillon reste en mémoire pendant les changements d’onglet et disparaît si tu recharges la page. « Bas » revient à la réponse la plus récente. Modèle permet de choisir le modèle et le niveau de raisonnement pour la prochaine tâche.
+Une fois connecté, ouvre Discussions Codex ou Chats. Choisis une discussion récente de /homeassistant ou touche Nouvelle discussion. Les discussions ouvertes ont chacune un onglet. Les brouillons texte sont enregistrés par navigateur. « Bas » revient à la réponse la plus récente. Modèle permet de choisir le modèle et le niveau de raisonnement pour la prochaine tâche.
 
 Joindre accepte la galerie, la caméra et les fichiers. Sélection multiple selon le navigateur. Les pièces ne sont transférées qu'à l'envoi, pour un maximum de 32 Mio cumulés. Les images JPEG, PNG, GIF et WebP sont aussi fournies comme images locales à Codex. Les documents et les autres formats sont référencés par leur chemin. Les fichiers envoyés restent sous /data/attachments et peuvent figurer dans les sauvegardes. N'envoie pas de secrets. Les données utilisées par le modèle peuvent être transmises à son fournisseur.
 
@@ -28,3 +28,13 @@ Tu peux envoyer un complément pendant une tâche lancée dans le chat. Les term
 Dans Chats, retrouve les onglets ouverts et les sessions récentes de Codex A et B du dossier /homeassistant. Le chat complète la liste de Codex à partir des 120 journaux locaux les plus récents. Recherche un titre ou envoie /resume seul dans le chat pour ouvrir la liste. Sélectionne le fil puis écris la suite. Attends que la tâche du terminal soit terminée.
 
 Dicter utilise le service vocal français du navigateur, qui peut transmettre le son à son fournisseur. L’écoute reprend après un silence tant que la discussion reste visible. Une courte coupure est possible à la relance. Stop rend le brouillon modifiable. Seul Envoyer le transmet à Codex. Si le micro est indisponible dans Companion, ouvre Home Assistant en HTTPS dans Chrome et autorise le microphone.
+
+## Onglets et affichage
+
+Utilise le + à droite des onglets pour lancer une autre discussion. Chats permet de reprendre une discussion existante. Chaque tâche lancée dans le chat dispose de son propre compteur. La croix masque la discussion sans arrêter la tâche. Dans Chats, sélectionne Reprendre pour retrouver le brouillon. Seul Arrêter demande une interruption à Codex. Une mise à jour ou un arrêt de l’application interrompt les tâches.
+
+Le menu ☰ ouvre les connexions SSH et SFTP et les deux terminaux avancés. Scinder affiche le dernier autre onglet utilisé ou propose un second volet. Unifier revient à un seul volet. Le bouton ⛶ masque les barres d’iSiSSH et demande le plein écran au navigateur. Si Home Assistant refuse cette demande, ses propres barres restent visibles. Réduire revient à la vue normale.
+
+Les onglets, positions de lecture, choix de modèle et brouillons texte sont enregistrés dans /data/workspaces par propriétaire et par navigateur. Ils peuvent figurer dans les sauvegardes. Évite les secrets. Les pièces non envoyées restent en mémoire uniquement, il faut les sélectionner à nouveau après rechargement. Effacer les données du navigateur fait perdre le lien avec cet espace. L’historique des discussions envoyées reste disponible dans Chats.
+
+Dans Chats, ferme d’abord l’onglet concerné, puis utilise ••• sur une discussion inactive sans brouillon pour la renommer ou l’archiver. Archives permet de la restaurer. La suppression définitive exige de saisir SUPPRIMER et concerne aussi les sous-discussions sur le serveur. Vérifie que le fil est inactif sur les autres appareils et dans les terminaux avant toute suppression.
