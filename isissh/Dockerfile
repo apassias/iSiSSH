@@ -11,6 +11,6 @@ WORKDIR /opt/studio
 COPY studio.tar.gz SHA256SUMS ./
 RUN sha256sum -c SHA256SUMS && tar xzf studio.tar.gz && rm studio.tar.gz \
  && printf '#!/bin/sh\nexec /usr/local/bin/python3 /opt/studio/ha_tool.pyc "$@"\n' >/usr/local/bin/ha-dev \
- && chmod 755 /usr/local/bin/ha-dev && python3 -c 'import server,ha_tool'
+ && chmod 755 /usr/local/bin/ha-dev && python3 -c 'import server,ha_tool,chat'
 ENV HOME=/data TERM=xterm-256color LANG=C.UTF-8 CODEX_HOME=/data/.codex
 ENTRYPOINT ["/usr/bin/tini","--","python3","/opt/studio/server.pyc"]

@@ -1,3 +1,7 @@
+## 3.0.0-beta.6
+
+Discussions Codex pour Home Assistant, historique, onglets, messages pendant une tâche, défilement tactile et pièces jointes multiples (32 Mio par message). Les fichiers sont stockés sous /data/attachments à l’envoi et conservés dans les données de l’application. Les terminaux A et B restent disponibles. Attendre la fin des tâches avant la mise à jour.
+
 ## 3.0.0-beta.5
 
 Vérification du compte après la connexion et au retour dans l’application. Accès direct à Codex A ou B et reprise du terminal. Une demande de connexion en attente reste active en arrière-plan jusqu’à sa fin ou son expiration.

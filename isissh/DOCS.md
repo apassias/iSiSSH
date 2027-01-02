@@ -14,3 +14,11 @@ Dès l’installation le conteneur peut modifier /homeassistant et appeler l’A
 La passerelle sauvegarde une partie des fichiers de configuration au lancement de Codex et conserve dix archives dans /data/backups. Ces fichiers peuvent contenir des secrets. Les bases de données et fichiers cachés sont exclus. Aucune restauration automatique. Conserve une sauvegarde indépendante.
 
 En cas d’accès refusé, vérifie le compte connecté, son ID et la présence des en-têtes utilisateur Ingress dans ta version du Supervisor. En cas d’échec de construction ou de démarrage, consulte les journaux du Supervisor et de l’application. Ne partage jamais de jeton ou de clé.
+
+## Discussions Codex
+
+Une fois connecté, ouvre Discussions Codex ou Chats. Choisis une discussion récente de /homeassistant ou touche Nouvelle discussion. Les discussions ouvertes ont chacune un onglet. Le brouillon reste en mémoire pendant les changements d’onglet et disparaît si tu recharges la page. « Bas » revient à la réponse la plus récente. Modèle permet de choisir le modèle et le niveau de raisonnement pour la prochaine tâche.
+
+Joindre accepte la galerie, la caméra et les fichiers. Sélection multiple selon le navigateur. Les pièces ne sont transférées qu'à l'envoi, pour un maximum de 32 Mio cumulés. Les images JPEG, PNG, GIF et WebP sont aussi fournies comme images locales à Codex. Les documents et les autres formats sont référencés par leur chemin. Les fichiers envoyés restent sous /data/attachments et peuvent figurer dans les sauvegardes. N'envoie pas de secrets. Les données utilisées par le modèle peuvent être transmises à son fournisseur.
+
+Tu peux envoyer un complément pendant une tâche lancée dans le chat. Les terminaux A et B restent indépendants. Attends la fin d'une tâche de terminal avant de reprendre sa discussion dans le chat. Le redémarrage de l’application interrompt les tâches en cours.

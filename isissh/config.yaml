@@ -1,7 +1,7 @@
 name: iSiSSH Studio (bêta)
-version: "3.0.0-beta.5"
+version: "3.0.0-beta.6"
 slug: isissh
-description: Terminal SSH et atelier Codex pour Home Assistant
+description: Discussions Codex, pièces jointes et terminaux SSH pour Home Assistant
 arch: [amd64, aarch64]
 startup: application
 # Tini is already the image entrypoint and must run as PID 1.
