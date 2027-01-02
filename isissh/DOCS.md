@@ -42,3 +42,7 @@ Dans Chats, ferme d’abord l’onglet concerné, puis utilise ••• sur une
 ## Statistiques
 
 Le bouton Stats reste accessible en plein écran. Le panneau affiche les mesures Linux accessibles à iSiSSH, l’espace du volume /homeassistant, les débits réseau du conteneur et le nombre de tâches lancées dans le chat. Les graphiques conservent jusqu’à 60 mesures, renouvelées toutes les trois secondes quand le panneau est ouvert. Le calcul du CPU et des débits commence à la deuxième mesure. Une valeur indisponible est représentée par un tiret.
+
+## Activité du serveur
+
+Sélectionne la jauge CPU, RAM ou Disque pour voir la courbe et le pic mesurés depuis l’ouverture de Stats, sur les 60 derniers relevés au maximum. Le premier point apparaît dès qu’une valeur est disponible. La réception et l’émission concernent iSiSSH. Ouvre « À propos des mesures » pour le détail.

@@ -1,3 +1,7 @@
+## 3.0.0-beta.10
+
+Nouvelle fenêtre Activité du serveur. Trois jauges interactives, historique et pic par ressource, débits séparés et détails repliables sur téléphone et tablette.
+
 ## 3.0.0-beta.9
 
 Bouton Stats dans la barre du haut et en plein écran. Graphiques CPU, RAM et disque, durée de fonctionnement, trafic du conteneur et nombre de tâches du chat.
