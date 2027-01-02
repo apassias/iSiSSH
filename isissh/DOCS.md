@@ -38,3 +38,7 @@ Le menu ☰ ouvre les connexions SSH et SFTP et les deux terminaux avancés. Sci
 Les onglets, positions de lecture, choix de modèle et brouillons texte sont enregistrés dans /data/workspaces par propriétaire et par navigateur. Ils peuvent figurer dans les sauvegardes. Évite les secrets. Les pièces non envoyées restent en mémoire uniquement, il faut les sélectionner à nouveau après rechargement. Effacer les données du navigateur fait perdre le lien avec cet espace. L’historique des discussions envoyées reste disponible dans Chats.
 
 Dans Chats, ferme d’abord l’onglet concerné, puis utilise ••• sur une discussion inactive sans brouillon pour la renommer ou l’archiver. Archives permet de la restaurer. La suppression définitive exige de saisir SUPPRIMER et concerne aussi les sous-discussions sur le serveur. Vérifie que le fil est inactif sur les autres appareils et dans les terminaux avant toute suppression.
+
+## Statistiques
+
+Le bouton Stats reste accessible en plein écran. Le panneau affiche les mesures Linux accessibles à iSiSSH, l’espace du volume /homeassistant, les débits réseau du conteneur et le nombre de tâches lancées dans le chat. Les graphiques conservent jusqu’à 60 mesures, renouvelées toutes les trois secondes quand le panneau est ouvert. Le calcul du CPU et des débits commence à la deuxième mesure. Une valeur indisponible est représentée par un tiret.

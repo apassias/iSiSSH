@@ -1,3 +1,7 @@
+## 3.0.0-beta.9
+
+Bouton Stats dans la barre du haut et en plein écran. Graphiques CPU, RAM et disque, durée de fonctionnement, trafic du conteneur et nombre de tâches du chat.
+
 ## 3.0.0-beta.8
 
 Onglets persistants, brouillons texte et chronomètres indépendants. Volets scindés, plein écran et connexions repliées. Gestion des discussions et des archives. Attendre la fin des tâches avant la mise à jour.
