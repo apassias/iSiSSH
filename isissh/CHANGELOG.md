@@ -1,3 +1,7 @@
+## 3.0.0-beta.7
+
+Reprise des discussions des terminaux depuis Chats ou /resume, recherche et onglets ouverts. Dictée en français avec relance après un silence et bouton Stop sur navigateur compatible. Attendre la fin des tâches avant la mise à jour.
+
 ## 3.0.0-beta.6
 
 Discussions Codex pour Home Assistant, historique, onglets, messages pendant une tâche, défilement tactile et pièces jointes multiples (32 Mio par message). Les fichiers sont stockés sous /data/attachments à l’envoi et conservés dans les données de l’application. Les terminaux A et B restent disponibles. Attendre la fin des tâches avant la mise à jour.

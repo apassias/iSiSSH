@@ -22,3 +22,9 @@ Une fois connecté, ouvre Discussions Codex ou Chats. Choisis une discussion ré
 Joindre accepte la galerie, la caméra et les fichiers. Sélection multiple selon le navigateur. Les pièces ne sont transférées qu'à l'envoi, pour un maximum de 32 Mio cumulés. Les images JPEG, PNG, GIF et WebP sont aussi fournies comme images locales à Codex. Les documents et les autres formats sont référencés par leur chemin. Les fichiers envoyés restent sous /data/attachments et peuvent figurer dans les sauvegardes. N'envoie pas de secrets. Les données utilisées par le modèle peuvent être transmises à son fournisseur.
 
 Tu peux envoyer un complément pendant une tâche lancée dans le chat. Les terminaux A et B restent indépendants. Attends la fin d'une tâche de terminal avant de reprendre sa discussion dans le chat. Le redémarrage de l’application interrompt les tâches en cours.
+
+## Reprise et dictée
+
+Dans Chats, retrouve les onglets ouverts et les sessions récentes de Codex A et B du dossier /homeassistant. Le chat complète la liste de Codex à partir des 120 journaux locaux les plus récents. Recherche un titre ou envoie /resume seul dans le chat pour ouvrir la liste. Sélectionne le fil puis écris la suite. Attends que la tâche du terminal soit terminée.
+
+Dicter utilise le service vocal français du navigateur, qui peut transmettre le son à son fournisseur. L’écoute reprend après un silence tant que la discussion reste visible. Une courte coupure est possible à la relance. Stop rend le brouillon modifiable. Seul Envoyer le transmet à Codex. Si le micro est indisponible dans Companion, ouvre Home Assistant en HTTPS dans Chrome et autorise le microphone.
