@@ -1,3 +1,7 @@
+## 3.0.0-beta.11
+
+Icônes des actions et barre Codex alignées avec Android. Dicter, Joindre, Envoyer puis Arrêter pendant une tâche.
+
 ## 3.0.0-beta.10
 
 Nouvelle fenêtre Activité du serveur. Trois jauges interactives, historique et pic par ressource, débits séparés et détails repliables sur téléphone et tablette.
